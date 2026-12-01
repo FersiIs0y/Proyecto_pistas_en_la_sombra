@@ -28,3 +28,13 @@ Proyecto interactivo / XR de investigación y resolución de pistas en Unreal En
    cd Proyecto_pistas_en_la_sombra
    git checkout main
    git pull origin main
+
+   Erika Valentin Herrera: Mecánica de agarre, inspección y colocación de pistas en el tablero PizarraCorcho
+
+Maria Teresa Arias Lopez: Estilo visual cel-shading, calibración de contornos y ajustes de post-procesado
+
+Arlett Guadalupe Martinez Gabriel: Diseño de narrativa del caso, redacción de pistas, carteles y textos de investigación
+
+Paola Hernandez Mendez: Iluminación ambiental, ambientación del escenario y pruebas de flujo/rendimiento en el nivel
+
+Fernanda (FersiIs0y): Conexión con hilo rojo en la pizarra, nuevas pistas interactivas (jeringa y frasco de pastillas) y diseño del escenario

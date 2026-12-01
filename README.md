@@ -38,3 +38,7 @@ Arlett Guadalupe Martinez Gabriel: Diseño de narrativa del caso, redacción de 
 Paola Hernandez Mendez: Iluminación ambiental, ambientación del escenario y pruebas de flujo/rendimiento en el nivel
 
 Fernanda (FersiIs0y): Conexión con hilo rojo en la pizarra, nuevas pistas interactivas (jeringa y frasco de pastillas) y diseño del escenario
+
+
+##GDD
+https://unruly-yam-9bb.notion.site/GDD-Pistas-en-la-sombra-3f24b55a843b80b28826f909315512d3
